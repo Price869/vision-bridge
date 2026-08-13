@@ -1,0 +1,13 @@
+{
+  "name": "vision-bridge",
+  "version": "1.0.0",
+  "description": "MCP server that analyzes images via an OpenAI-compatible vision API, so text-only models can read images.",
+  "type": "module",
+  "main": "index.js",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.0.0"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
