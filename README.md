@@ -58,6 +58,29 @@ VisionBridge 在中间加一层转换：
 
 ---
 
+## Why VisionBridge (English summary)
+
+> **Paste an image, get an answer — no saving, no switching, no local files.**
+>
+> VisionBridge bridges screenshots to text-only LLMs (DeepSeek, etc.) so they
+> can "see" what you paste. Compared to mainstream alternatives:
+>
+> - **Paste directly, nothing to save** — Ctrl+V in opencode converts
+>   automatically; in any other OpenAI-compatible client, just point your
+>   baseURL at the proxy. No saving the image to disk, no extra tools.
+> - **No model switching, no context break** — stay on DeepSeek in one
+>   conversation; conversion happens behind the scenes.
+> - **Nothing touches disk** — images are sent as in-memory base64 data URLs,
+>   no temp files, no residue on your machine.
+> - **Cheap** — uses a small vision model (gpt-4o-mini / qwen3.5-omni-flash),
+>   ~0.01 USD per image, far cheaper than multimodal big models.
+> - **Universal** — one idea, three forms (proxy / MCP / opencode plugin):
+>   works with Cursor, Cherry Studio, Claude Desktop, opencode, and more.
+> - **Privacy-first** — images go only to the vision service *you* configure;
+>   keys come from env vars, zero hardcoded secrets in code.
+
+---
+
 ## 你需要的两样东西
 
 1. **一个支持图片的 API**（视觉模型）。
